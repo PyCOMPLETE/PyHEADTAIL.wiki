@@ -19,7 +19,9 @@ Beam dynamics studies with PyHEADTAIL include
 **at CERN:**
 * radio frequency gymnastics to create hollow longitudinal phase space distributions in the Proton Synchrotron Booster
 * injection oscillations with indirect and direct space charge effects at the Proton Synchrotron
+* quadrupolar mode frequency shift from direct space charge at the Proton Synchrotron employing particle-in-cell algorithms
 * electron cloud instability simulations along the acceleration ramp of the Super Proton Synchrotron
+* octupole resonance excitation with direct space charge effects at the Super Proton Synchrotron
 * radio frequency quadrupole proof-of-principle studies for enhanced Landau damping at the Large Hadron Collider
 * double harmonic radio frequency systems and their impact on transverse impedance related instabilities for the High Luminosity Large Hadron Collider
 
