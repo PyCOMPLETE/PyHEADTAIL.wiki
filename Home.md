@@ -16,12 +16,14 @@ This wiki explains how to
 # What is PyHEADTAIL used for?
 Beam dynamics studies with PyHEADTAIL include
 
-## CERN:
+**CERN:**
 * radio frequency gymnastics to create hollow longitudinal phase space distributions in the Proton Synchrotron Booster
 * injection oscillations with indirect and direct space charge effects at the Proton Synchrotron
 * electron cloud instability simulations along the acceleration ramp of the Super Proton Synchrotron
 * radio frequency quadrupole proof-of-principle studies for enhanced Landau damping at the Large Hadron Collider
 * double harmonic radio frequency systems and their impact on transverse impedance related instabilities for the High Luminosity Large Hadron Collider
 
-## PSI:
+**PSI:**
 * microwave instability simulations for the Swiss Light Source
+
+The [collective effects course](http://kli.web.cern.ch/kli/) at the [US Particle Accelerator School 2015](http://uspas.fnal.gov/programs/2015/ODU/courses/collective-effects.shtml) has been taught using PyHEADTAIL.
