@@ -26,4 +26,4 @@ Beam dynamics studies with PyHEADTAIL include
 **PSI:**
 * microwave instability simulations for the Swiss Light Source
 
-The [collective effects course](http://kli.web.cern.ch/kli/) at the [US Particle Accelerator School 2015](http://uspas.fnal.gov/programs/2015/ODU/courses/collective-effects.shtml) has been taught using PyHEADTAIL.
+The [collective effects course](http://kli.web.cern.ch/kli/) at the [US Particle Accelerator School 2015](http://uspas.fnal.gov/programs/2015/ODU/courses/collective-effects.shtml) has been taught using PyHEADTAIL. The exercises contain jupyter notebooks with instructive examples how to use PyHEADTAIL.
