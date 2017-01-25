@@ -20,7 +20,7 @@ Our main goal: keep the master branch as clean as possible. Based on the aforeme
 1. initiate release:
     - specify new version (major/minor/patch)
         - open `release/vX.Y.Z` branch
-        - bump version in `_version.py`
+        - bump version in `PyHEADTAIL/_version.py`
     - pass all unit tests in `PyHEADTAIL/testing` directory
     - open github pull request from `release/vX.Y.Z` into `master`
 2. finalise release:
