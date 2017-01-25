@@ -1,5 +1,3 @@
-## Our Development Workflow
-
 We are happy to take your github pull request. For more involved developers, please note the following details on our workflow.
 
 ### Concept
