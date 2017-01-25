@@ -10,7 +10,7 @@ Our adopted baseline:
 
 Please write an e-mail to adrian.oeftiger (at) cern.ch if you require access to the mind map or the trello board.
 
-Figure: overview over the central ideas of the feature-based git branching model
+_Figure: overview over the central ideas of the feature-based git branching model_
 ![git branching model](http://nvie.com/img/git-model@2x.png)
 
 ### PyHEADTAIL Release Process
