@@ -10,9 +10,6 @@ Our adopted baseline:
 
 Note: Please write an e-mail to adrian.oeftiger (at) cern.ch if you require access to the mind map or the trello board.
 
-_Figure: overview over the central ideas of the feature-based git branching model by Vincent Driessen_
-![git branching model](http://nvie.com/img/git-model@2x.png)
-
 ### PyHEADTAIL Release Process
 
 Our main goal: keep the master branch as clean as possible. Based on the aforementioned branching model, the `develop` branch gathers all new features to be released. The release process is split into two steps:
@@ -31,3 +28,6 @@ Our main goal: keep the master branch as clean as possible. Based on the aforeme
     - publish github release
 
 Between these two steps, further adjustments to the already included new features can be made to the release candidate. Further completed new features should go into the `develop` branch for the next release candidate.
+
+_Figure: overview over the central ideas of the feature-based git branching model by Vincent Driessen_
+![git branching model](http://nvie.com/img/git-model@2x.png)
