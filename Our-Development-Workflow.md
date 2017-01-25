@@ -6,11 +6,11 @@ On the first of the [PyHEADTAIL Developer Meetings](https://indico.cern.ch/categ
 Our adopted baseline:
 - we structure ideas for future development or identified issues in our [mind map](https://www.mindmeister.com/506969754);
 - we organise our current implementation work via our [trello kanban board](https://trello.com/b/OQQGimo5/pyheadtail-development);
-- we employ the successful [feature-based git branching model](http://nvie.com/posts/a-successful-git-branching-model/) for development and our release process.
+- we employ Vincent Driessen's [feature-based git branching model](http://nvie.com/posts/a-successful-git-branching-model/) for development and our release process.
 
 Please write an e-mail to adrian.oeftiger (at) cern.ch if you require access to the mind map or the trello board.
 
-_Figure: overview over the central ideas of the feature-based git branching model_
+_Figure: overview over the central ideas of the feature-based git branching model by Vincent Driessen_
 ![git branching model](http://nvie.com/img/git-model@2x.png)
 
 ### PyHEADTAIL Release Process
