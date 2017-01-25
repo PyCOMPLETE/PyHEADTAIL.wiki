@@ -8,7 +8,7 @@ Our adopted baseline:
 - we organise our current implementation work via our [trello kanban board](https://trello.com/b/OQQGimo5/pyheadtail-development);
 - we employ Vincent Driessen's [git branching model](http://nvie.com/posts/a-successful-git-branching-model/) for feature-based development and our release process.
 
-Please write an e-mail to adrian.oeftiger (at) cern.ch if you require access to the mind map or the trello board.
+Note: Please write an e-mail to adrian.oeftiger (at) cern.ch if you require access to the mind map or the trello board.
 
 _Figure: overview over the central ideas of the feature-based git branching model by Vincent Driessen_
 ![git branching model](http://nvie.com/img/git-model@2x.png)
@@ -21,6 +21,7 @@ Our main goal: keep the master branch as clean as possible. Based on the aforeme
     - specify new version (major/minor/patch)
         - open `release/vX.Y.Z` branch
         - bump version in `PyHEADTAIL/_version.py`
+    - successfully complete `make` (i.e. require working cython and f2py compilation)
     - pass all unit tests in `PyHEADTAIL/testing` directory
     - open github pull request from `release/vX.Y.Z` into `master`
 2. finalise release:
