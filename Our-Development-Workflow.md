@@ -24,7 +24,7 @@ Our main goal: keep the master branch as clean as possible. Based on the aforeme
 2. finalise release:
     - accept pull request and merge into `master`
     - delete `release/vX.Y.Z` branch
-    - tag version on `master` commit (`git tag -a`)
+    - tag version on `master` commit (`git tag -a vX.Y.Z -m 'PyHEADTAIL vX.Y.Z'`)
     - publish github release
 
 Between these two steps, further adjustments to the already included new features can be made to the release candidate. Further completed new features should go into the `develop` branch for the next release candidate.
