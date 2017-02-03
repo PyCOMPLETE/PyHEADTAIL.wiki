@@ -19,9 +19,9 @@ Our main goal: keep the master branch as clean as possible. Based on the aforeme
         - open `release/vX.Y.Z` branch
         - bump version in `PyHEADTAIL/_version.py`
     - successfully complete `make` (i.e. require working cython and f2py compilation)
-    - pass all unit tests in `PyHEADTAIL/testing` directory
     - open github pull request from `release/vX.Y.Z` into `master`
 2. finalise release:
+    - pass all unit tests in `PyHEADTAIL/testing` directory
     - accept pull request and merge into `master`
     - delete `release/vX.Y.Z` branch
     - tag version on `master` commit (`git tag -a vX.Y.Z -m 'PyHEADTAIL vX.Y.Z'`)
