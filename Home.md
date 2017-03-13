@@ -15,20 +15,7 @@ This wiki explains how to
 4. [contribute to development](https://github.com/PyCOMPLETE/PyHEADTAIL/wiki/Our-Development-Workflow) (and how the workflow is devised)
 
 ## What is PyHEADTAIL used for?
-Beam dynamics studies with PyHEADTAIL include
 
-**at CERN:**
-* radio frequency gymnastics to create hollow longitudinal phase space distributions in the Proton Synchrotron Booster
-* injection oscillations with indirect and direct space charge effects at the Proton Synchrotron
-* quadrupolar mode frequency shift from direct space charge at the Proton Synchrotron employing particle-in-cell algorithms
-* electron cloud instability simulations along the acceleration ramp of the Super Proton Synchrotron
-* octupole resonance excitation with direct space charge effects at the Super Proton Synchrotron
-* radio frequency quadrupole proof-of-principle studies for enhanced Landau damping at the Large Hadron Collider
-* double harmonic radio frequency systems and their impact on transverse impedance related instabilities for the High Luminosity Large Hadron Collider
-
-**at PSI:**
-* microwave instability simulations for the Swiss Light Source
-
-If you use PyHEADTAIL for further interesting studies, please let us know.
+PyHEADTAIL is used at CERN and other labs to study a wide range of collective effects in synchrotrons. In particular it is used to study impedance effects such as coherent tune shifts, the development of coherent modes and instabilities and TMCI thresholds. It can employ both low beta wakes as well as ultra-relativistic wake fields. In combination with PyECLOUD it is used to explore electron cloud instabilities in a vast variety of configurations, i.e. investigating the impact of electron clouds within different chamber geometries and in different magnetic field environments. The impact of sophisticated transverse feedback systems including bandwidth limitation and the underlying digital signal processing chain can be included and studied in conjunction with the aforementioned collective effects. Novel instability mitigation techniques such as wideband feedback systems or longitudinal-to-transverse Landau damping are being assessed with PyHEADTAIL.
 
 The [collective effects course](http://kli.web.cern.ch/kli/) at the [US Particle Accelerator School 2015](http://uspas.fnal.gov/programs/2015/ODU/courses/collective-effects.shtml) has been taught using PyHEADTAIL. The [exercises](http://kli.web.cern.ch/kli/) contain jupyter notebooks with instructive examples how to use PyHEADTAIL.
