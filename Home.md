@@ -24,6 +24,6 @@ In combination with PyECLOUD it is used to explore electron cloud instabilities 
 
 The impact of sophisticated transverse feedback systems including bandwidth limitation and the underlying digital signal processing chain can be included and studied in conjunction with the aforementioned collective effects.
 
-Novel instability mitigation techniques such as wideband feedback systems or longitudinal-to-transverse Landau damping are being assessed with PyHEADTAIL.
+Novel instability mitigation techniques such as wideband feedback systems or longitudinal-to-transverse Landau damping are also being assessed with PyHEADTAIL.
 
 The [collective effects course](http://kli.web.cern.ch/kli/) at the [US Particle Accelerator School 2015](http://uspas.fnal.gov/programs/2015/ODU/courses/collective-effects.shtml) has been taught using PyHEADTAIL. The [exercises](http://kli.web.cern.ch/kli/) contain jupyter notebooks with instructive examples how to use PyHEADTAIL.
