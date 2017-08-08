@@ -28,5 +28,8 @@ Novel instability mitigation techniques such as wideband feedback systems or lon
 
 Further studies make used of the feature rich space charge module to explore the impact of space charge or the strong support for flexible longitudinal tracking to investigate the impact of multi-harmonic RF systems on the coherent beam stability.
 
-The [collective effects course](http://kli.web.cern.ch/kli/) at the [US Particle Accelerator School 2015](http://uspas.fnal.gov/programs/2015/ODU/courses/collective-effects.shtml) has been taught using PyHEADTAIL. The [exercises](http://kli.web.cern.ch/kli/) contain jupyter notebooks with instructive examples how to use PyHEADTAIL. 
-(NB: the exercises work with PyHEADTAIL v1.2.0 (the current version in March 2015). In the meantime, a few structural improvements in the library broke backwards compatibility and the notebooks would need some polishing to run with current versions -- this is left as an exercise to the interested reader ;-)
+The [collective effects course](http://kli.web.cern.ch/kli/) at the [US Particle Accelerator School 2015](http://uspas.fnal.gov/programs/2015/ODU/courses/collective-effects.shtml) has been taught using PyHEADTAIL. The [exercises](http://kli.web.cern.ch/kli/) contain jupyter notebooks with instructive examples how to use PyHEADTAIL<sup>†</sup>.
+
+***
+
+<sup>†<sub>NB: the exercises work with PyHEADTAIL v1.2.0 (the current version in March 2015). In the meantime, a few structural improvements in the library broke backwards compatibility and the notebooks would need some polishing to run with current versions -- this is left as an exercise to the interested reader ;-)</sub></sup>
