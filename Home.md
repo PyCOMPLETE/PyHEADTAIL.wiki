@@ -5,6 +5,8 @@ PyHEADTAIL is
 * based on macro-particles to model collective effects of charged beam plasmas;
 * developed and maintained at CERN.
 
+Find a [quick start tutorial](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/blob/master/index.ipynb) in our [playground repository of script snippets and PyHEADTAIL module explanations](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/).
+
 ## Contents
 
 This wiki explains how to 
