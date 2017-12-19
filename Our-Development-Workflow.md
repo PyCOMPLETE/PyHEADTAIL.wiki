@@ -17,15 +17,16 @@ Our main goal: keep the master branch as clean as possible. Based on the aforeme
 1. initiate release:
     - specify new version (major/minor/patch)
         - open `release/vX.Y.Z` branch
-        - bump version in `PyHEADTAIL/_version.py`
     - successfully complete `make` (i.e. require working cython and f2py compilation)
     - open github pull request from `release/vX.Y.Z` into `master`
 2. finalise release:
     - pass all unit tests in `PyHEADTAIL/testing` directory
+    - bump version in `PyHEADTAIL/_version.py`
     - accept pull request and merge into `master`
     - delete `release/vX.Y.Z` branch
     - tag version on `master` commit (`git tag -a vX.Y.Z -m 'PyHEADTAIL vX.Y.Z'`)
     - publish github release
+    - publish PyPI release
 
 Between these two steps, further adjustments to the already included new features can be made to the release candidate. Further completed new features should go into the `develop` branch for the next release candidate.
 
