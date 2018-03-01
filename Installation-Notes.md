@@ -45,5 +45,5 @@ And there you go, start using PyHEADTAIL!
 
     PyHEADTAIL 1.12.4
 
-For a single installation of PyHEADTAIL we recommended to add
+For a single installation of PyHEADTAIL we recommend to add
 the PyHEADTAIL path to your `PYTHONPATH` environment variable.
