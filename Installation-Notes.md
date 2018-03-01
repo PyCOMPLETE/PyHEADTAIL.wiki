@@ -1,35 +1,49 @@
-Currently only a git-clone of the repository is supported, i.e. you will need to have git installed.
-(This is because downloading the github processed zip is missing the versioning and will not allow ./install to work.)
+PyHEADTAIL is written in C and Python.
+Currently, PyHEADTAIL is compatible with Python v2.7.
 
-# Installation
-Installation of PyHEADTAIL on linux is straight forward:
+Installation for Users
+----------------------
 
-- Clone the repository in a local folder:
+For using PyHEADTAIL without modifying the source code,
+we recommend to install the latest version via PyPI:
 
-$ git clone https://github.com/PyCOMPLETE/PyHEADTAIL
+    $ pip install PyHEADTAIL
 
-- Go to the folder and run the installation script:
+Installation for Developers
+---------------------------
 
-$ cd PyHEADTAIL
+For developers of PyHEADTAIL, we recommend to install a stand-alone
+package from the source code using git. For GPU usage, the developer
+version is required (the Makefile is included in the source code
+version only).
 
-$ make
+We recommend to use the Anaconda package manager (for Python 2.7) to simplify installing.
+You can obtain it from [anaconda.org](anaconda.com/download/#linux).
+
+Installation of PyHEADTAIL on linux (having git installed)
+is straight forward.
+
+Clone the repository in a local folder:
+
+    $ git clone https://github.com/PyCOMPLETE/PyHEADTAIL
+
+Go to the folder and run the installation script:
+
+    $ cd PyHEADTAIL
+
+    $ make
 
 And there you go, start using PyHEADTAIL!
 
-$ cd ..
+    $ cd ..
 
-$ ipython
+    $ ipython
 
-[...]
+    ...
 
-In [1]: import PyHEADTAIL
+    In [1]: import PyHEADTAIL
 
-PyHEADTAIL v1.10.5
+    PyHEADTAIL 1.12.4
 
-
-
-Please use the pre-push script 'pre-push.py' if you want to contribute
-to the repository. It only lets you push to the develop and master branch if
-no unit tests fail.
-
-To install (creates a symlink): ln -s ../../pre-push.py .git/hooks/pre-push
+For a single installation of PyHEADTAIL we recommended to add
+the PyHEADTAIL path to your `PYTHONPATH` environment variable.
