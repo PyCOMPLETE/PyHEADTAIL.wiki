@@ -7,7 +7,9 @@
 
 
 ## Physics Studies Based on PyHEADTAIL Simulations
-* **"Beam Instabilities in Hadron Synchrotrons"**, E. Metral et al., IEEE Trans. Nucl. Sci. 63 (2016) 1001-1050. [IEEE paper](https://ieeexplore.ieee.org/abstract/document/7445885/), [CERN link](http://cds.cern.ch/record/2262299)
+* **"Beam Instabilities in Hadron Synchrotrons"**, E. Métral et al., IEEE Trans. Nucl. Sci. 63 (2016) 1001-1050. [IEEE paper](https://ieeexplore.ieee.org/abstract/document/7445885/), [CERN link](http://cds.cern.ch/record/2262299)
 * **"Single-Bunch Stability With Direct Space Charge"**, A. Oeftiger, ICFA Impedances and Beam Instabilities workshop (2016). [poster](http://cds.cern.ch/record/2290575?ln=en)
+* **"Space Charge Mitigation With Longitudinally Hollow Bunches"**, A. Oeftiger, S. Hancock and G. Rumolo, ICFA Hadron Beams conference (2016).  [paper](http://cds.cern.ch/record/2242787?ln=en), [poster](http://cds.cern.ch/record/2253326?ln=en)
+* **"Space Charge Mitigation by Hollow Bunches"**, A. Oeftiger, CERN Doctoral Poster Session (2014). [poster](http://cds.cern.ch/record/1695141?ln=en)
 
 These lists are not exhaustive. If you have further suggestions to be added, please let us know ([@like2000](https://github.com/like2000), [@aoeftiger](https://github.com/aoeftiger))
