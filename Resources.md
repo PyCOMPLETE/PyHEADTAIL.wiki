@@ -1,7 +1,8 @@
 # Literature and References
 
 ## Algorithms and Design of the PyHEADTAIL Library
-* **"Space charge modules for PyHEADTAIL"**, A. Oeftiger and S. Hegglin, HB'2016 conference (2016). [paper](http://cds.cern.ch/record/2239290?ln=en), [poster](http://cds.cern.ch/record/2253327?ln=en)
+* **"Code development for collective effects"**, K. Li et al., ICFA Hadron Beams conference (2016). [paper](http://cds.cern.ch/record/2248383?ln=en), [slides](http://accelconf.web.cern.ch/AccelConf/hb2016/talks/weam3x01_talk.pdf)
+* **"Space charge modules for PyHEADTAIL"**, A. Oeftiger and S. Hegglin, ICFA Hadron Beams conference (2016). [paper](http://cds.cern.ch/record/2239290?ln=en), [poster](http://cds.cern.ch/record/2253327?ln=en)
 * **"Review of CPU and GPU Faddeeva Implementations"**, A. Oeftiger et al., IPAC'2016 conference (2016). [paper](http://cds.cern.ch/record/2207430?ln=en)
 
 
