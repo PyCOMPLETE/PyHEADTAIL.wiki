@@ -11,6 +11,7 @@
 * **"Single-Bunch Stability With Direct Space Charge"**, A. Oeftiger, ICFA Impedances and Beam Instabilities workshop (2017). [poster](http://cds.cern.ch/record/2290575?ln=en)
 * **"Use of RF quadrupole structures to enhance stability in accelerator rings"**, M. Schenk et al., ICFA Hadron Beams conference (2016). [paper](http://cds.cern.ch/record/2199104?ln=en)
 * **"Space Charge Mitigation With Longitudinally Hollow Bunches"**, A. Oeftiger, S. Hancock and G. Rumolo, ICFA Hadron Beams conference (2016). [paper](http://cds.cern.ch/record/2242787?ln=en), [poster](http://cds.cern.ch/record/2253326?ln=en)
+* **"Radio Frequency Quadrupole for Landau Damping in Accelerators: Analytical and numerical studies"**, A. Grudiev, K. Li and M. Schenk, ICFA Hadron Beams (2014). [paper](http://cds.cern.ch/record/2159002), [slides](http://accelconf.web.cern.ch/AccelConf/HB2014/talks/weo4ab01_talk.pdf)
 * **"Space Charge Mitigation by Hollow Bunches"**, A. Oeftiger, CERN Doctoral Poster Session (2014). [poster](http://cds.cern.ch/record/1695141?ln=en)
 
 These lists are not exhaustive. If you have further suggestions to be added, please let us know ([@like2000](https://github.com/like2000), [@aoeftiger](https://github.com/aoeftiger)). A list of papers using the "PyHEADTAIL" keyword can be found on the [CERN Document Server](http://cds.cern.ch/search?f=keyword&p=PyHEADTAIL&ln=en) as well as on [Google Scholar](https://scholar.google.ch/scholar?q=pyheadtail).
