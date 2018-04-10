@@ -1,4 +1,5 @@
 # Literature and References
+In the following you may find a non-exhaustive list of papers related to the PyHEADTAIL library.
 
 ## Algorithms and Design of the PyHEADTAIL Library
 * **"Code development for collective effects"**, K. Li et al., ICFA Hadron Beams conference (2016). [paper](http://cds.cern.ch/record/2248383?ln=en), [slides](http://accelconf.web.cern.ch/AccelConf/hb2016/talks/weam3x01_talk.pdf)
@@ -14,4 +15,4 @@
 * **"Radio Frequency Quadrupole for Landau Damping in Accelerators: Analytical and numerical studies"**, A. Grudiev, K. Li and M. Schenk, ICFA Hadron Beams (2014). [paper](http://cds.cern.ch/record/2159002), [slides](http://accelconf.web.cern.ch/AccelConf/HB2014/talks/weo4ab01_talk.pdf)
 * **"Space Charge Mitigation by Hollow Bunches"**, A. Oeftiger, CERN Doctoral Poster Session (2014). [poster](http://cds.cern.ch/record/1695141?ln=en)
 
-These lists are not exhaustive. If you have further suggestions to be added, please let us know ([@like2000](https://github.com/like2000), [@aoeftiger](https://github.com/aoeftiger)). A list of papers using the "PyHEADTAIL" keyword can be found on the [CERN Document Server](http://cds.cern.ch/search?f=keyword&p=PyHEADTAIL&ln=en) as well as on [Google Scholar](https://scholar.google.ch/scholar?q=pyheadtail).
+If you have further suggestions to be added, please let us know ([@like2000](https://github.com/like2000), [@aoeftiger](https://github.com/aoeftiger)). A list of papers using the "PyHEADTAIL" keyword can be found on the [CERN Document Server](http://cds.cern.ch/search?f=keyword&p=PyHEADTAIL&ln=en) as well as on [Google Scholar](https://scholar.google.ch/scholar?q=pyheadtail).
