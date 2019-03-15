@@ -5,7 +5,7 @@ PyHEADTAIL is
 * based on macro-particles to model collective effects of charged beam plasmas;
 * developed and maintained at CERN.
 
-Find a [quick start tutorial](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/blob/master/index.ipynb) in our [playground repository](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/) of script snippets and PyHEADTAIL module explanations. There is also an [impedance-driven head-tail instability example for the LHC](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/tree/master/LHC_instability) as a fully working simulation case.
+Find a [quick start tutorial](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/blob/master/Tutorial.ipynb) in our [playground repository](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/) of script snippets and PyHEADTAIL module explanations. There is also an [impedance-driven head-tail instability example for the LHC](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/tree/master/LHC_instability) as a fully working simulation case.
 
 ## Contents
 
@@ -13,7 +13,7 @@ This wiki explains how to
 
 1. [set up PyHEADTAIL](https://github.com/PyCOMPLETE/PyHEADTAIL/wiki/Installation-Notes)
 2. [use PyHEADTAIL](https://github.com/PyCOMPLETE/PyHEADTAIL/wiki/How-to-use-PyHEADTAIL)
-3. [exploit the GPU for simulations](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/blob/master/PyHEADTAIL_on_GPU_Tutorial.ipynb)
+3. [exploit the GPU for simulations](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/blob/master/howto_notebooks/PyHEADTAIL_on_GPU_Tutorial.ipynb)
 4. [contribute to development](https://github.com/PyCOMPLETE/PyHEADTAIL/wiki/Our-Development-Workflow) (and how the workflow is devised)
 
 ## What is PyHEADTAIL used for?
