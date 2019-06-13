@@ -3,7 +3,7 @@
 PyHEADTAIL is 
 * a python library to numerically simulate particle beam dynamics;
 * based on macro-particles to model collective effects of charged beam plasmas;
-* developed and maintained at CERN.
+* developed and maintained at CERN and GSI.
 
 Find a [quick start tutorial](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/blob/master/Tutorial.ipynb) in our [playground repository](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/) of script snippets and PyHEADTAIL module explanations. There is also an [impedance-driven head-tail instability example for the LHC](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/tree/master/full_simulations/LHC_instability) as a fully working simulation case.
 
