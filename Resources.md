@@ -19,4 +19,10 @@ In the following you may find a non-exhaustive list of papers related to the PyH
 * **"Experimental stabilization of transverse collective instabilities in the LHC with second order chromaticity"**, M. Schenk et al., Phys. Rev. Accel. Beams (2018). [paper](https://journals.aps.org/prab/abstract/10.1103/PhysRevAccelBeams.21.084401)
 * **"Vlasov description of the effects of nonlinear chromaticity on transverse coherent beam instabilities"**, M. Schenk et al., Phys. Rev. Accel. Beams (2018). [paper](https://journals.aps.org/prab/abstract/10.1103/PhysRevAccelBeams.21.084402)
 
+# Slides
+These are some potentially useful and concise slides as an overview on PyHEADTAIL, some from our [PyHEADTAIL developer meetings](https://indico.cern.ch/category/6360/):
+* [PyHEADTAIL Playground, testing and release process](https://indico.cern.ch/event/799991/)
+* [GPU integration in PyHEADTAIL](https://indico.cern.ch/event/807697/)
+* [Space Charge integration in PyHEADTAIL](https://indico.cern.ch/event/828068/)
+
 If you have further suggestions to be added, please let us know ([@like2000](https://github.com/like2000), [@aoeftiger](https://github.com/aoeftiger)). A list of papers using the "PyHEADTAIL" keyword can be found on the [CERN Document Server](http://cds.cern.ch/search?f=keyword&p=PyHEADTAIL&ln=en) as well as on [Google Scholar](https://scholar.google.ch/scholar?q=pyheadtail).
