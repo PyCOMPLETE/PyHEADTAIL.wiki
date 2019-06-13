@@ -2,6 +2,7 @@
 In the following you may find a non-exhaustive list of papers related to the PyHEADTAIL library.
 
 ## Algorithms and Design of the PyHEADTAIL Library
+* **"An Overview of PyHEADTAIL"**, A. Oeftiger, CERN note (2019). [paper](http://cds.cern.ch/record/2672381?ln=en)
 * **"Code development for collective effects"**, K. Li et al., ICFA Hadron Beams conference (2016). [paper](http://cds.cern.ch/record/2248383?ln=en), [slides](http://accelconf.web.cern.ch/AccelConf/hb2016/talks/weam3x01_talk.pdf)
 * **"Space charge modules for PyHEADTAIL"**, A. Oeftiger and S. Hegglin, ICFA Hadron Beams conference (2016). [paper](http://cds.cern.ch/record/2239290?ln=en), [poster](http://cds.cern.ch/record/2253327?ln=en)
 * **"Review of CPU and GPU Faddeeva Implementations"**, A. Oeftiger et al., IPAC'2016 conference (2016). [paper](http://cds.cern.ch/record/2207430?ln=en)
@@ -13,6 +14,9 @@ In the following you may find a non-exhaustive list of papers related to the PyH
 * **"Use of RF quadrupole structures to enhance stability in accelerator rings"**, M. Schenk et al., ICFA Hadron Beams conference (2016). [paper](http://cds.cern.ch/record/2199104?ln=en)
 * **"Space Charge Mitigation With Longitudinally Hollow Bunches"**, A. Oeftiger, S. Hancock and G. Rumolo, ICFA Hadron Beams conference (2016). [paper](http://cds.cern.ch/record/2242787?ln=en), [poster](http://cds.cern.ch/record/2253326?ln=en)
 * **"Radio Frequency Quadrupole for Landau Damping in Accelerators: Analytical and numerical studies"**, A. Grudiev, K. Li and M. Schenk, ICFA Hadron Beams (2014). [paper](http://cds.cern.ch/record/2159002), [slides](http://accelconf.web.cern.ch/AccelConf/HB2014/talks/weo4ab01_talk.pdf)
+* **"Analysis of transverse beam stabilization with radio frequency quadrupoles"**, M. Schenk et al., Phys. Rev. Accel. Beams (2017). [paper](https://journals.aps.org/prab/abstract/10.1103/PhysRevAccelBeams.20.104402)
 * **"Space Charge Mitigation by Hollow Bunches"**, A. Oeftiger, CERN Doctoral Poster Session (2014). [poster](http://cds.cern.ch/record/1695141?ln=en)
+* **"Experimental stabilization of transverse collective instabilities in the LHC with second order chromaticity"**, M. Schenk et al., Phys. Rev. Accel. Beams (2018). [paper](https://journals.aps.org/prab/abstract/10.1103/PhysRevAccelBeams.21.084401)
+* **"Vlasov description of the effects of nonlinear chromaticity on transverse coherent beam instabilities"**, M. Schenk et al., Phys. Rev. Accel. Beams (2018). [paper](https://journals.aps.org/prab/abstract/10.1103/PhysRevAccelBeams.21.084402)
 
 If you have further suggestions to be added, please let us know ([@like2000](https://github.com/like2000), [@aoeftiger](https://github.com/aoeftiger)). A list of papers using the "PyHEADTAIL" keyword can be found on the [CERN Document Server](http://cds.cern.ch/search?f=keyword&p=PyHEADTAIL&ln=en) as well as on [Google Scholar](https://scholar.google.ch/scholar?q=pyheadtail).
