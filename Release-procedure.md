@@ -9,7 +9,7 @@ cd docsrc
 make html
 cp -r build/html/* ../docs
 ```
-(this requires the sphinx package, it can be installed by ```pip install sphinx```)
+   - (this requires the sphinx package, which can be installed by ```pip install sphinx```)
  - Commit the changes in the sphinx documentation
  - Create a release branch and push it to the github repository:
 ```
