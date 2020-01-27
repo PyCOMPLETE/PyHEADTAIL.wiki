@@ -1,4 +1,4 @@
-We are happy to take your github pull request. For more involved developers, please note the following details on our workflow.
+We are happy to take your github pull request. We employ Vincent Driessen's [git branching model](http://nvie.com/posts/a-successful-git-branching-model/) for feature-based development and our release process.
 <!--
 ### Concept
 On the first of the [PyHEADTAIL Developer Meetings](https://indico.cern.ch/category/6360/) we developed a [workflow structure](https://indico.cern.ch/event/380927/contributions/904806/attachments/758892/1040993/Development_process.pdf) to simplify concurrent development of PyHEADTAIL.
@@ -9,7 +9,7 @@ Our adopted baseline:
 - we employ Vincent Driessen's [git branching model](http://nvie.com/posts/a-successful-git-branching-model/) for feature-based development and our release process.
 
 Note: Please write an e-mail to adrian.oeftiger (at) cern.ch if you require access to the mind map or the trello board.
- -->
+
 ### PyHEADTAIL Release Process
 
 A detailed description of the procedure is provided in the following presentation:
@@ -32,6 +32,7 @@ Our main goal: keep the master branch as clean as possible. Based on the aforeme
     - publish PyPI release
 
 Between these two steps, further adjustments to the already included new features can be made to the release candidate. Further completed new features should go into the `develop` branch for the next release candidate.
+ -->
 
 _Figure: overview over the central ideas of the feature-based git branching model by Vincent Driessen_
 ![git branching model](http://nvie.com/img/git-model@2x.png)
