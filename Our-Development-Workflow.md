@@ -12,6 +12,9 @@ Note: Please write an e-mail to adrian.oeftiger (at) cern.ch if you require acce
 
 ### PyHEADTAIL Release Process
 
+A detailed description of the procedure is provided in the following presentation:
+ - [https://indico.cern.ch/event/687072/contributions/2818657](https://indico.cern.ch/event/687072/contributions/2818657)
+
 Our main goal: keep the master branch as clean as possible. Based on the aforementioned branching model, the `develop` branch gathers all new features to be released. The release process is split into two steps:
 
 1. initiate release:
