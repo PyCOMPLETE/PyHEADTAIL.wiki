@@ -1,7 +1,8 @@
 Please proceed as follows:
+ - Merge master into the develop branch
  - Merge new features into the develop branch
- - Change the version number in ```PyHEADTAIL/_version.py``` and commit the change
  - Run the tests!
+ - Change the version number in ```PyHEADTAIL/_version.py``` and commit the change
  - Create a release branch and push it to the github repository:
 ```
 git checkout -b release/v1.14.0
