@@ -1,5 +1,5 @@
 PyHEADTAIL is written in C and Python.
-Currently, PyHEADTAIL is compatible with Python v2.7.
+Currently, PyHEADTAIL is compatible with Python v3.6.
 
 Installation for Users
 ----------------------
@@ -17,7 +17,7 @@ package from the source code using git. For GPU usage, the developer
 version is required (the Makefile is included in the source code
 version only).
 
-We recommend to use the Anaconda package manager (for Python 2.7) to simplify installing.
+We recommend to use the Anaconda package manager to simplify installing.
 You can obtain it from [anaconda.org](anaconda.com/download/#linux).
 
 Installation of PyHEADTAIL on linux (having git installed)
