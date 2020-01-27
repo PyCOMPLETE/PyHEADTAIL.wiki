@@ -2,6 +2,8 @@ We are happy to take your github pull request. We employ Vincent Driessen's [git
 
 Feel free to fork the PyHEADTAIL repository to implement new features or fixes. If you would want your modifications to be included in PyHEADTAIL, please open a pull request to the develop branch. Before doing so, make sure that your version passes all the [tests](Tests).
 
+**For maintainers:** the procedure to merge features and fixes into the master and release new versions on GiHub and PyPI is available [here](Release-procedure).
+
 <!--
 ### Concept
 On the first of the [PyHEADTAIL Developer Meetings](https://indico.cern.ch/category/6360/) we developed a [workflow structure](https://indico.cern.ch/event/380927/contributions/904806/attachments/758892/1040993/Development_process.pdf) to simplify concurrent development of PyHEADTAIL.
