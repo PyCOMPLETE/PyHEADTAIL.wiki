@@ -28,7 +28,7 @@ snap install hub --classic
 pip install twine
 ```
 
- - Push a new release to PyPI, using release script:
+ - Push a new release to PyPI, using release script (you need to be a PyHEADTAIL maintainer in PyPI):
 ```
 python release.py
 ```
