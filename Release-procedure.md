@@ -10,9 +10,25 @@ git push --set-upstream origin release/v1.14.0
 ```
  - From github, open a pull request to the master
  - Merge the pull request from github (requires approval from a second maintainer)
- - Delete the release branch
+ - Delete the release branch in github
  - Pull the new master
 ```
 git checkout master
 git pull
+```
+ - Tag the new version and push the new tags
+```
+git tag -a v1.14.0 -m "PyHEADTAIL v1.14.0"
+git push --tags
+```
+ - Make a new release on github
+ - Make sure you have twine and hub. On Ubuntu they can be installed by:
+```
+snap install hub --classic
+pip install twine
+```
+
+ - Push a new release to PyPI, using release script:
+```
+python release.py
 ```
