@@ -3,6 +3,14 @@ Please proceed as follows:
  - Merge new features into the develop branch
  - Run the tests!
  - Change the version number in ```PyHEADTAIL/_version.py``` and commit the change
+ - Regenerate sphinx documentation:
+```
+cd docsrc
+make html
+cp -r build/html/* ../docs
+```
+(this requires the sphinx package, it can be installed by ```pip install sphinx```)
+ - Commit the changes in the sphinx documentation
  - Create a release branch and push it to the github repository:
 ```
 git checkout -b release/v1.14.0
