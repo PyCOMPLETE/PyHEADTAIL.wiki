@@ -1,1 +1,2 @@
-https://indico.cern.ch/event/687072/contributions/2818657/attachments/1577562/2491645/releasetool.pdf
+The procedure is described in the following presentation:
+ - [https://indico.cern.ch/event/687072/contributions/2818657](https://indico.cern.ch/event/687072/contributions/2818657)
