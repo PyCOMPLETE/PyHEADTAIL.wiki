@@ -5,18 +5,18 @@ PyHEADTAIL is
 * based on macro-particles to model collective effects of charged beam plasmas;
 * developed and maintained at CERN and GSI.
 
-Find a [quick start tutorial](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/blob/master/Tutorial.ipynb) in our [playground repository](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/) of script snippets and PyHEADTAIL module explanations. There is also an [impedance-driven head-tail instability example for the LHC](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/tree/master/full_simulations/LHC_instability) as a fully working simulation case.
+Find a [quick start tutorial](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/blob/master/Tutorial.ipynb) in our [playground repository](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/) of script snippets and PyHEADTAIL module explanations. There is also an [impedance-driven head-tail instability example for the LHC](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/tree/master/full_simulations/LHC_instability) as a fully working simulation case. In addition, a notebook explaining <br>how to [exploit the GPU for simulations](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/blob/master/howto_notebooks/PyHEADTAIL_on_GPU_Tutorial.ipynb) can also be found there.
 
 The code structure is documented by [sphinx pages](https://pycomplete.github.io/PyHEADTAIL/index.html).
 
 ## Contents
 
-This wiki explains how to 
+This wiki contains
 
-1. [set up PyHEADTAIL](https://github.com/PyCOMPLETE/PyHEADTAIL/wiki/Installation-Notes)
-2. [use PyHEADTAIL](https://github.com/PyCOMPLETE/PyHEADTAIL/wiki/How-to-use-PyHEADTAIL)
-3. [exploit the GPU for simulations](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/blob/master/howto_notebooks/PyHEADTAIL_on_GPU_Tutorial.ipynb)
-4. [contribute to development](https://github.com/PyCOMPLETE/PyHEADTAIL/wiki/Our-Development-Workflow) (and how the workflow is devised)
+ * An explanation of how to [set up PyHEADTAIL](Installation-Notes);
+ * An explanation of how to [contribute to development](Our-Development-Workflow) (and how the workflow is devised);
+ * Some [resources](Resources) describing the PyHEADTAIL library and its use cases.
+
 
 ## What is PyHEADTAIL used for?
 
@@ -32,7 +32,7 @@ Novel instability mitigation techniques such as wideband feedback systems or lon
 
 Further studies make used of the feature rich space charge module to explore the impact of space charge or the strong support for flexible longitudinal tracking to investigate the impact of multi-harmonic RF systems on the coherent beam stability.
 
-The [collective effects course](http://kli.web.cern.ch/kli/) at the [US Particle Accelerator School 2015](http://uspas.fnal.gov/programs/2015/ODU/courses/collective-effects.shtml) has been taught using PyHEADTAIL. The [exercises](http://kli.web.cern.ch/kli/) contain jupyter notebooks with instructive examples how to use PyHEADTAIL<sup>†</sup>.
+The [collective effects course](http://kli.web.cern.ch/kli/) at the [US Particle Accelerator School 2015](http://uspas.fnal.gov/programs/2015/ODU/courses/collective-effects.shtml) has been taught using PyHEADTAIL. The [exercises](http://kli.web.cern.ch/kli/) contain jupyter notebooks with instructive examples of how to use PyHEADTAIL<sup>†</sup>.
 
 ***
 
