@@ -4,8 +4,8 @@ In the following you may find a non-exhaustive list of papers related to the PyH
 The PyHEADTAIL structure and applications of the library have been presented on several occasions:
 
 * [general short overview](https://indico.cern.ch/event/378615/contributions/901034/)
+* [more comprehensive overview and upgrades](https://indico.cern.ch/event/580876/contributions/2355019/)
 * [motivation, some history, structure and applications](https://indico.cern.ch/event/320542/)
-* [recent overview and upgrades](https://indico.cern.ch/event/580876/contributions/2355019/)
 <!-- * [space charge suite](https://eventbooking.stfc.ac.uk/uploads/spacecharge15/oeftiger-pyheadtail.pdf) -->
 
 ## Algorithms and Design of the PyHEADTAIL Library
