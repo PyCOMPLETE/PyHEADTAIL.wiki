@@ -1,0 +1,10 @@
+## Physics Studies Based on PyHEADTAIL Simulations
+* **"Beam Instabilities in Hadron Synchrotrons"**, E. Métral et al., IEEE Trans. Nucl. Sci. 63 (2016) 1001-1050. [IEEE paper](https://ieeexplore.ieee.org/abstract/document/7445885/), [CERN link](http://cds.cern.ch/record/2262299)
+* **"Single-Bunch Stability With Direct Space Charge"**, A. Oeftiger, ICFA Impedances and Beam Instabilities workshop (2017). [poster](http://cds.cern.ch/record/2290575?ln=en)
+* **"Use of RF quadrupole structures to enhance stability in accelerator rings"**, M. Schenk et al., ICFA Hadron Beams conference (2016). [paper](http://cds.cern.ch/record/2199104?ln=en)
+* **"Space Charge Mitigation With Longitudinally Hollow Bunches"**, A. Oeftiger, S. Hancock and G. Rumolo, ICFA Hadron Beams conference (2016). [paper](http://cds.cern.ch/record/2242787?ln=en), [poster](http://cds.cern.ch/record/2253326?ln=en)
+* **"Radio Frequency Quadrupole for Landau Damping in Accelerators: Analytical and numerical studies"**, A. Grudiev, K. Li and M. Schenk, ICFA Hadron Beams (2014). [paper](http://cds.cern.ch/record/2159002), [slides](http://accelconf.web.cern.ch/AccelConf/HB2014/talks/weo4ab01_talk.pdf)
+* **"Analysis of transverse beam stabilization with radio frequency quadrupoles"**, M. Schenk et al., Phys. Rev. Accel. Beams (2017). [paper](https://journals.aps.org/prab/abstract/10.1103/PhysRevAccelBeams.20.104402)
+* **"Space Charge Mitigation by Hollow Bunches"**, A. Oeftiger, CERN Doctoral Poster Session (2014). [poster](http://cds.cern.ch/record/1695141?ln=en)
+* **"Experimental stabilization of transverse collective instabilities in the LHC with second order chromaticity"**, M. Schenk et al., Phys. Rev. Accel. Beams (2018). [paper](https://journals.aps.org/prab/abstract/10.1103/PhysRevAccelBeams.21.084401)
+* **"Vlasov description of the effects of nonlinear chromaticity on transverse coherent beam instabilities"**, M. Schenk et al., Phys. Rev. Accel. Beams (2018). [paper](https://journals.aps.org/prab/abstract/10.1103/PhysRevAccelBeams.21.084402)
