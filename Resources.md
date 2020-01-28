@@ -1,6 +1,13 @@
 # Literature and References
 In the following you may find a non-exhaustive list of papers related to the PyHEADTAIL library.
 
+The PyHEADTAIL structure and applications of the library have been presented on several occasions:
+
+* [general short overview](https://indico.cern.ch/event/378615/contributions/901034/)
+* [motivation, some history, structure and applications](https://indico.cern.ch/event/320542/)
+* [recent overview and upgrades](https://indico.cern.ch/event/580876/contributions/2355019/)
+<!-- * [space charge suite](https://eventbooking.stfc.ac.uk/uploads/spacecharge15/oeftiger-pyheadtail.pdf) -->
+
 ## Algorithms and Design of the PyHEADTAIL Library
 * **"An Overview of PyHEADTAIL"**, A. Oeftiger, CERN note (2019). [paper](http://cds.cern.ch/record/2672381?ln=en)
 * **"Code development for collective effects"**, K. Li et al., ICFA Hadron Beams conference (2016). [paper](http://cds.cern.ch/record/2248383?ln=en), [slides](http://accelconf.web.cern.ch/AccelConf/hb2016/talks/weam3x01_talk.pdf)
