@@ -1,6 +1,6 @@
 **[[Home]]**
-   * **[[Installation Notes]]**
+   * **[[Installation notes|Installation Notes]]**
    * **[[Resources]]**
-   * **[[Our Development Workflow]]**
+   * **[[Development workflow|Our Development Workflow]]**
       * [[Release procedure]]
       * [[Tests]]
