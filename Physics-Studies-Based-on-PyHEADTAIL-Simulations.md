@@ -1,4 +1,5 @@
-## Physics Studies Based on PyHEADTAIL Simulations
+In the following you may find a non-exhaustive list of papers with studies that use the PyHEADTAIL library.
+
 * **"Beam Instabilities in Hadron Synchrotrons"**, E. Métral et al., IEEE Trans. Nucl. Sci. 63 (2016) 1001-1050. [IEEE paper](https://ieeexplore.ieee.org/abstract/document/7445885/), [CERN link](http://cds.cern.ch/record/2262299)
 * **"Single-Bunch Stability With Direct Space Charge"**, A. Oeftiger, ICFA Impedances and Beam Instabilities workshop (2017). [poster](http://cds.cern.ch/record/2290575?ln=en)
 * **"Use of RF quadrupole structures to enhance stability in accelerator rings"**, M. Schenk et al., ICFA Hadron Beams conference (2016). [paper](http://cds.cern.ch/record/2199104?ln=en)
