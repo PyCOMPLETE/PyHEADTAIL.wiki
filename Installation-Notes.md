@@ -47,3 +47,17 @@ And there you go, start using PyHEADTAIL!
 
 For a single installation of PyHEADTAIL we recommend to add
 the PyHEADTAIL path to your `PYTHONPATH` environment variable.
+
+Installation on MacOS with Anaconda
+-----------------------------------
+
+After cloning the repository and creating a python 3 Anaconda 
+environment, one needs additional packages to be able to compile
+the code. The following set of commands might work:
+
+    $ conda install clang clangdev libclang clangxx clang_osx-64 
+    $ conda install gfortran_osx-64 libgfortran
+    $ pip install cython h5py
+    $ cd PyHEADTAIL
+    $ make
+    $ pip install -e.
