@@ -57,6 +57,7 @@ the code. The following set of commands might work:
 
     $ conda install clang clangdev libclang clangxx clang_osx-64 
     $ conda install gfortran_osx-64 libgfortran
+    $ conda activate <MY_PYTHON3_ENV>
     $ pip install cython h5py
     $ cd PyHEADTAIL
     $ make
