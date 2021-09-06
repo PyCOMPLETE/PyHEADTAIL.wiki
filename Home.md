@@ -12,7 +12,7 @@ Find a [quick start tutorial](https://github.com/PyCOMPLETE/PyHEADTAIL-playgroun
 This wiki contains
 
  * An explanation of how to [set up PyHEADTAIL](Installation-Notes);
- * An explanation of how to [contribute to development](Our-Development-Workflow);
+ * An explanation of how to [contribute to development](Contributing to PyHEADTAIL);
  * Some [resources](Resources) describing the PyHEADTAIL library and its use cases.
 
 
