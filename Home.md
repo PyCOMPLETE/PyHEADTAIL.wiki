@@ -7,8 +7,6 @@ PyHEADTAIL is
 
 Find a [quick start tutorial](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/blob/master/Tutorial.ipynb) in our [playground repository](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/) of script snippets and PyHEADTAIL module explanations. There is also an [impedance-driven head-tail instability example for the LHC](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/tree/master/full_simulations/LHC_instability) as a fully working simulation case. In addition, a notebook explaining how to [exploit the GPU for simulations](https://github.com/PyCOMPLETE/PyHEADTAIL-playground/blob/master/howto_notebooks/PyHEADTAIL_on_GPU_Tutorial.ipynb) can also be found there.
 
-The code structure is documented by [sphinx pages](https://pycomplete.github.io/PyHEADTAIL/index.html).
-
 ## Contents
 
 This wiki contains
