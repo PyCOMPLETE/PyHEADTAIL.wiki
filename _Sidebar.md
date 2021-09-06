@@ -3,6 +3,6 @@
    * **[[Resources]]**
       * [[Design and application|Design and application of PyHEADTAIL]]
       * [[Physics studies|Physics Studies Based on PyHEADTAIL Simulations]]
-   * **[[Development workflow|Our Development Workflow]]**
+   * **[[Contributing to PyHEADTAIL]]**
       * [[Release procedure]]
       * [[Tests]]
