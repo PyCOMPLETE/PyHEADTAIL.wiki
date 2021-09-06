@@ -1,6 +1,6 @@
-We are happy to take your github pull request. We employ Vincent Driessen's [git branching model](http://nvie.com/posts/a-successful-git-branching-model/) for feature-based development and our release process.
+We are very happy to take your github pull request. 
 
-Feel free to fork the PyHEADTAIL repository to implement new features or fixes. If you would want your modifications to be included in PyHEADTAIL, please open a pull request to the develop branch. Before doing so, make sure that your version passes all the [tests](Tests).
+Feel free to fork the PyHEADTAIL repository to implement new features or fixes. If you would want your modifications to be included in PyHEADTAIL, please open a pull request to the master branch. Before doing so, make sure that your version passes all the [tests](Tests).
 
 **For maintainers:** the procedure to merge features and fixes into the master and release new versions on github and PyPI is available [here](Release-procedure).
 
