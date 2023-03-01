@@ -1,5 +1,7 @@
 In the following you may find a non-exhaustive list of papers describing studies that use the PyHEADTAIL library.
 
+* **"Simulation study of the space charge limit in heavy-ion synchrotrons"**, A. Oeftiger et al., Phys. Rev. Accel. Beams (2022). [paper](https://journals.aps.org/prab/abstract/10.1103/PhysRevAccelBeams.25.054402)
+* **"Self-consistent long-term dynamics of space charge driven resonances in 2D and 3D"**, I. Hofmann, A. Oeftiger and O. Boine-Frankenheim, Phys. Rev. Accel. Beams (2021). [paper](https://journals.aps.org/prab/abstract/10.1103/PhysRevAccelBeams.24.024201)
 * **"Experimental stabilization of transverse collective instabilities in the LHC with second order chromaticity"**, M. Schenk et al., Phys. Rev. Accel. Beams (2018). [paper](https://journals.aps.org/prab/abstract/10.1103/PhysRevAccelBeams.21.084401)
 * **"Vlasov description of the effects of nonlinear chromaticity on transverse coherent beam instabilities"**, M. Schenk et al., Phys. Rev. Accel. Beams (2018). [paper](https://journals.aps.org/prab/abstract/10.1103/PhysRevAccelBeams.21.084402)
 * **"Single-Bunch Stability With Direct Space Charge"**, A. Oeftiger, ICFA Impedances and Beam Instabilities workshop (2017). [poster](http://cds.cern.ch/record/2290575?ln=en)
