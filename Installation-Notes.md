@@ -41,7 +41,6 @@ This version can be downloaded and installed as follows:
 
 Please note that the parallel multi-bunch simulations require a parallel HDF5 installation (you can find instructions on installation from source [here](https://github.com/PyCOMPLETE/PyECLOUD/wiki/Setup-python-3-%28including-mpi4py%29-without-admin-rights)).  
 
-
 Installation on MacOS with Anaconda
 -----------------------------------
 
