@@ -19,8 +19,6 @@ version only).
 
     $ git clone https://github.com/PyCOMPLETE/PyHEADTAIL
 
-Go to the folder and run the installation script:
-
     $ cd PyHEADTAIL
 
     $ make
