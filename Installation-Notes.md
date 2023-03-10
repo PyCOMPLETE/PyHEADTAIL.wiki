@@ -31,7 +31,9 @@ PyHEADTAIL for single- and multi-bunch simulations is available on the branch `r
 This version can be downloaded and installed as follows:
 
 $ git clone https://github.com/PyCOMPLETE/PyHEADTAIL
+
 $ git checkout release/v1.17.0
+
 $ pip install -e PyHEADTAIL
 
 Please note that the parallel multi-bunch simulations require a parallel HDF5 installation (you can find instructions on installation from source here).  
