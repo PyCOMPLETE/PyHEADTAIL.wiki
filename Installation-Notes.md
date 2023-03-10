@@ -27,6 +27,7 @@ Go to the folder and run the installation script:
 
 Installation for multi-bunch simulations
 ----------------------------------------
+
 PyHEADTAIL for single- and multi-bunch simulations is available on the branch `release/v1.17.0` as a pre-release version.
 This version can be downloaded and installed as follows:
 
