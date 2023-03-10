@@ -17,14 +17,6 @@ package from the source code using git. For GPU usage, the developer
 version is required (the Makefile is included in the source code
 version only).
 
-We recommend to use the Anaconda package manager to simplify installing.
-You can obtain it from [anaconda.org](anaconda.com/download/#linux).
-
-Installation of PyHEADTAIL on linux (having git installed)
-is straight forward.
-
-Clone the repository in a local folder:
-
     $ git clone https://github.com/PyCOMPLETE/PyHEADTAIL
 
 Go to the folder and run the installation script:
@@ -32,19 +24,6 @@ Go to the folder and run the installation script:
     $ cd PyHEADTAIL
 
     $ make
-
-And there you go, start using PyHEADTAIL!
-
-    $ cd ..
-
-    $ ipython
-
-    ...
-
-    In [1]: import PyHEADTAIL
-
-For a single installation of PyHEADTAIL we recommend to add
-the PyHEADTAIL path to your `PYTHONPATH` environment variable.
 
 Installation on MacOS with Anaconda
 -----------------------------------
