@@ -33,9 +33,7 @@ This version can be downloaded and installed as follows:
     $ git clone https://github.com/PyCOMPLETE/PyHEADTAIL
 
     $ cd PyHEADTAIL
-
     $ git checkout release/v1.17.0
-
     $ cd ..
 
     $ pip install -e PyHEADTAIL
