@@ -1,5 +1,5 @@
 PyHEADTAIL is written in C and Python.
-Currently, PyHEADTAIL is compatible with Python v3.6.
+Currently, PyHEADTAIL is compatible with Python v3.6+.
 
 Installation for Users
 ----------------------
